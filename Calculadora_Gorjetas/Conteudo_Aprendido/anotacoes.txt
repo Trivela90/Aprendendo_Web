@@ -1,0 +1,32 @@
+---- HTML ----
+
+lang: Define the language
+(html lang="pt-BR" tell us that the whole site will be in Portuguese)
+
+<head>: Think of it as a configuration block (you are only setting parameters)
+Its content will not be displayed on the page.
+
+<meta>: metadata
+- charset (codificação dos caracteres usados na página)
+- name    (nome que se dá ao metadado criado)
+- content (não sei dizer o que exatamente é)
+
+<link>: relações entre o documento HTML e recursos externos
+- rel  (tipo de relação)
+- href (informa qual vai ser o documento externo)
+
+
+<body>: É o elemento em que preencherá a tela com conteúdo
+
+<input>: Definindo a maneira como o usuário irá fornecer informações
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input
+
+
+
+
+---- CSS ----
+https://developer.mozilla.org/en-US/docs/Web/CSS/background-color
+https://developer.mozilla.org/pt-BR/docs/Web/CSS/display
+
+browser is in fullscreen mode, the viewport is the entire screen.
+browser in not in full screen, the viewport is the size of the browser window.
